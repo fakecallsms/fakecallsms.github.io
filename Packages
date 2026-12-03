@@ -1,0 +1,18 @@
+Package: com.fcsms.app
+Version: 0.3.2
+Architecture: iphoneos-arm
+Maintainer: fakecallsms
+Installed-Size: 2144
+Depends: firmware (>= 5.0)
+Filename: debs/com.fcsms.app_0.3.2_iphoneos-arm.deb
+Size: 1194100
+MD5sum: d78e8b4d03899a02497a324c245e26ef
+SHA1: 4cb79bb466b104306956a2f6f9476d075ee92c67
+SHA256: 82d90e2fce5ec5e07dac79969c4581207b0597ece90df8c056d75340e5b529b3
+Section: Utilities
+Description: Fake incoming call and SMS for iOS 5.0 - 10.3.4
+Author: fakecallsms
+Depiction: https://fakecallsms.github.io/depiction.html
+Icon: file:///Applications/FCSMS.app/Icon@2x.png
+Name: FCSMS
+
