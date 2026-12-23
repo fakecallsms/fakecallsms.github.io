@@ -1,0 +1,29 @@
+Architectures: iphoneos-arm
+Codename: ios
+Components: main
+Date: Wed, 23 Dec 2026 13:15:45 +0000
+Description: Fake call and SMS for old iOS
+Label: FakeCallSMS
+Origin: FakeCallSMS
+Suite: stable
+Version: 1.0
+MD5Sum:
+ 473ec3bdcac32fc8b8d20fb4f3b77464             1107 Packages
+ 20cfb05d4aa4df27054407f575ded565              690 Packages.bz2
+ 4b28fac1d930808d47b2efc99cb07723              605 Packages.gz
+ 94bc8157da65ffeff154bd4c4d088c21             1764 Release
+SHA1:
+ 7a9d6b79dcadcdc2636f6c5952df5c233ca5d4f5             1107 Packages
+ 26735e232ac2dcf604324a4cb275e777a6b8b965              690 Packages.bz2
+ b98f8abaf0780a9873ca73870fc7b4c0387cf9dc              605 Packages.gz
+ 909085322c02029f1a425d2d776866fcf87edf05             1764 Release
+SHA256:
+ 5914afa7f06fc7e810463700fa47c4d6dcc81623e6e349fb8e6a871123971411             1107 Packages
+ da5624c64fff2a0cbecf3b914b4dbf98a815ed94b2721106344884abdf293c8d              690 Packages.bz2
+ d030ab2ba46b079d75143400368483ee40cbd1b0c90aadab85aa15d0fe9e0d2d              605 Packages.gz
+ 2ad7ffa844a0b3b0fc4f3a20ddd1532921ebfd08b56ef0a86b735b09c91ce481             1764 Release
+SHA512:
+ d6f7632802d9ca2de8902d2b55c8a45fa50b43eb2b757410a17581c5aa1dea568824c8bf496a02ccce3a7bdc44022e46e4cb92ecae884c30308640972066c48f             1107 Packages
+ 93540d2c225d5e1de0815a3dab594915f9474826f7790bb866b8dcd9f9dd50fdae662c4e6efa7e150080a6947220db65643fdc7eac8539967bd9653c0084bc92              690 Packages.bz2
+ 4a57e9c3ec98478f5bae24ab2c2692207aa3419a8a8f80a857912be95f1be73dfad842c72467728f84721e58144c40f4b1efa5e4cb86fd8c4059c1bbaabfaeec              605 Packages.gz
+ 2fd415d457f240b15299951f45aa398484f702741d70f76519383e85e817ad7c27e7a09e9c19ceac8913b702af833365d2f9ca3d6e824de1d7e6b55504d44f4d             1764 Release
